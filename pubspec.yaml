@@ -71,6 +71,17 @@ flutter:
     - assets/img/hipopotamo.jpg
     - assets/img/girafa.jpg
     - assets/img/fundo.jpg
+    - assets/img/img1.PNG
+    - assets/img/img2.PNG
+    - assets/img/AplicativoMapas.png
+    - assets/img/AplicativoMapas2.png
+    - assets/img/Aplicativo Mapas3.png
+    - assets/img/AplicativoMapas4.png
+    - assets/img/AplicativoMapas5.png
+    - assets/img/image.png
+    - assets/img/AplicativoMapas6.png
+
+
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

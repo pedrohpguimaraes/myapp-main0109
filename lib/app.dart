@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'presentation/pages/text/horaDePraticar4/home_page1.dart';
+//import 'presentation/pages/text/geomaster/testeApp10.dart';
+import 'presentation/pages/text/horaDePraticar6/home_page1.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
